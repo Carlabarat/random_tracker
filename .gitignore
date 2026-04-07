@@ -1,3 +1,10 @@
-cache/*
+.venv/
+cache/
 *.log
 *.pyc
+terraform/.terraform/
+terraform/terraform.tfvars
+terraform/*.tfstate*
+credentials/
+live_tracking.csv
+__pycache__/
